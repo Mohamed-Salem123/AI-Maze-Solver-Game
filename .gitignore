@@ -1,0 +1,18 @@
+# Build outputs and binaries
+*.com
+*.exe
+*.obj
+*.lst
+
+# Error and log artifacts
+*.err
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
